@@ -20,8 +20,8 @@ There are two use cases in this lab assignment.
 2) Youtube search page which shows the related videos for the search keyword using the youtube API.
 
 Part 1.
-Creating a tic-tac-toe game using Angular JS.
-The web page look like this below image.
+* Creating a tic-tac-toe game using Angular JS.
+* The web page look like this below image.
 
 ![fig1](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/tic1.png?raw=true)
 
@@ -30,14 +30,14 @@ The web page look like this below image.
 
 
 
-Webpage when any one player wins.
+* Webpage when any one player wins.
 
 ![fig3](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/tic3.png?raw=true)
 
 
-Code:
-HTML code:
-Created a HTML page with title Tut.
+* Code:
+* HTML code:
+* Created a HTML page with title Tut.
 
 ![fig4](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/ticCodeHtml.png?raw=true)
 
@@ -47,14 +47,14 @@ CSS Code:
 ![fig5](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/ticCodeCss.png?raw=true)
 
 
-Angular Js code.
-Creating a tic-tac-toe board in this code snippet and also Creating a function to reset the board, which means making the board empty again after calling this function.
+* Angular Js code.
+* Creating a tic-tac-toe board in this code snippet and also Creating a function to reset the board, which means making the board empty again after calling this function.
 
 ![fig6](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/ticjs1.png?raw=true)
 
 
 
-In this code snippet, we created functions to check the symbols in the board match in each row, each column and also checks both the diagonals. 
+* In this code snippet, we created functions to check the symbols in the board match in each row, each column and also checks both the diagonals. 
 
 ![fig7](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/ticjs2.png?raw=true)
 
@@ -62,7 +62,7 @@ In this code snippet, we created functions to check the symbols in the board mat
 ![fig 8](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/TIC-TAC-TOE/ScreenShots/ticjs3.png?raw=true)
 
 
-Here, we created functions like “setWinner”, which sets the winner. The other functions we created here is the functions which marks the winning row.
+* Here, we created functions like “setWinner”, which sets the winner. The other functions we created here is the functions which marks the winning row.
 
 
 
@@ -74,10 +74,10 @@ Here, we created functions like “setWinner”, which sets the winner. The othe
 
 
 **Part 2:**
-In this use case we use the youtube API to get the search results of the text keyword searched in the search bar. 
+* In this use case we use the youtube API to get the search results of the text keyword searched in the search bar. 
 
 
-The Home page for our website is below.
+* The Home page for our website is below.
 
 
 ![fig 12](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/Youtube-API/ScreenShots/youtube1.png?raw=true)
@@ -89,12 +89,12 @@ The search results for the keyword “Hello” is below
 ![fig 14](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/Youtube-API/ScreenShots/ytube3.png?raw=true)
 
 
-The below screenshot shows the page is responsive to the window size. Below is the mobile window size.
+* The below screenshot shows the page is responsive to the window size. Below is the mobile window size.
 
 ![fig 15](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/Youtube-API/ScreenShots/ytube4.png?raw=true)
 
 
-Code for HTML is,
+* Code for HTML is,
 
 ![fig 16](https://github.com/Dileep1111/Web-lab-Assignment-2/blob/master/Source/Youtube-API/ScreenShots/ytubeHtml.png?raw=true)
 
